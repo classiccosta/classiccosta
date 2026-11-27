@@ -1,8 +1,12 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark-9b5ca7a.png">
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light-1b6a7c1.png">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-3041cf7.png">
-  <img alt="Diogo Costa, Frontend Software Engineer. React, TypeScript, Next.js, OutSystems." src="assets/banner-light-59dc07a.png" width="100%">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/banner-mobile-dark-9b5ca7a.png">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/banner-mobile-light-1b6a7c1.png">
+  <source media="(prefers-color-scheme: dark) and (prefers-reduced-motion: reduce)" srcset="assets/banner-dark-3041cf7.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-light-59dc07a.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark-anim-382a6b6.webp">
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light-anim-07ba291.webp">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-anim-389e146.webp">
+  <img alt="Diogo Costa, Frontend Software Engineer. React, TypeScript, Next.js, OutSystems." src="assets/banner-light-anim-ff9c75c.webp" width="100%">
 </picture>
 <br><br>
 
