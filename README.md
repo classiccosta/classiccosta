@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark-9249196.png">
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light-c94967b.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark-9b5ca7a.png">
+  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light-1b6a7c1.png">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark-3041cf7.png">
   <img alt="Diogo Costa, Frontend Software Engineer. React, TypeScript, Next.js, OutSystems." src="assets/banner-light-59dc07a.png" width="100%">
 </picture>
