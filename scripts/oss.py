@@ -23,8 +23,8 @@ START, END = "<!-- OSS:START -->", "<!-- OSS:END -->"
 SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
 MONO = "ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace"
 THEME = {
-    "dark": dict(border="#3b5463", icon="#88c0d0", muted="#9aa5b8", link="#88c0d0"),
-    "light": dict(border="#a7c4d3", icon="#4c6f99", muted="#4c566a", link="#4c6f99"),
+    "dark": dict(border="#4B4E4B", icon="#D2EE46", muted="#C4C8C1", link="#D2EE46"),
+    "light": dict(border="#C9CDC3", icon="#4D6209", muted="#4F564D", link="#4D6209"),
 }
 MERGE_ICON = (
     '<path d="M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/><path d="M5 6a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/>'
